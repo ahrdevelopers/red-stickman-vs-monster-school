@@ -1,0 +1,13 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "textSettings": "НАСТРОЙКИ",
+        "textShop": "МАГАЗИН",
+        "textButtonPlay": "ИГРАТЬ",
+        "textLevelSelection": "ВЫБОР УРОВНЯ",
+        "textLevel": "УРОВЕНЬ",
+        "textUpgrade": "УЛУЧШЕНИЕ",
+        "textSkin": "ГЕРОЙ",
+        "textNoAdsAvailable": "НЕТ ДОСТУПНОЙ РЕКЛАМЫ"
+    }
+}

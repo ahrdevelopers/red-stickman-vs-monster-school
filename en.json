@@ -1,0 +1,13 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "textSettings": "SETTINGS",
+        "textShop": "SHOP",
+        "textButtonPlay": "PLAY",
+        "textLevelSelection": "LEVEL SELECTION",
+        "textLevel": "LEVEL ",
+        "textUpgrade": "UPGRADE",
+        "textSkin": "SKIN",
+        "textNoAdsAvailable": "NO ADS AVAILABLE"
+    }
+}
